@@ -289,65 +289,6 @@ Clinical AI surveillance system for electronic health records (EHR) and epidemio
 
 </div>
 
----
-
-<!-- ================= SECTION 7: LEARNING AND CAREER FOCUS ================= -->
-## 🎯 Technical Roadmap &amp; Focus
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3 align="left">⚡ Systems &amp; Data Engineering</h3>
-<ul>
-<li><b>Distributed Processing:</b> Advancing partition pruning, broadcast variables, and query plan optimization in Spark.</li>
-<li><b>Lakehouse Architecture:</b> Implementing Delta Lake ACID transactions, time travel, and compaction mechanisms.</li>
-<li><b>Data Governance:</b> Automating schema enforcement, metadata cataloging, and automated unit testing.</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3 align="left">🏢 Enterprise &amp; Machine Learning</h3>
-<ul>
-<li><b>Enterprise Integration:</b> Working with SAP HANA data models, Core Data Services (CDS), and OData services.</li>
-<li><b>ML Engineering:</b> Designing reproducible model pipelines with experiment tracking and low-latency endpoints.</li>
-<li><b>Career Trajectory:</b> Actively preparing for high-impact Data Engineer, AI/ML Engineer, and Data Scientist roles.</li>
-</ul>
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= SECTION 8: PROFESSIONAL FOOTER ================= -->
-## 📬 Contact &amp; Professional Links
-
-<div align="center">
-
-<p align="center">
-Open to discussing data architectures, machine learning workflows, internships, or collaborations:
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shayad-fakir-5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-linkedin.com%2Fin%2Fshayad--fakir--5-161B22?style=flat-square&logo=linkedin&logoColor=f0f6fc" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:shayadfakir2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-shayadfakir2006%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=f0f6fc" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Shayad-F-4" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-github.com%2FShayad--F--4-161B22?style=flat-square&logo=github&logoColor=f0f6fc" alt="GitHub" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://shayadfakir.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-shayadfakir.dev-161B22?style=flat-square&logo=googlechrome&logoColor=f0f6fc" alt="Portfolio" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/Shayad-F-4/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-leetcode.com%2Fu%2FShayad--F--4-161B22?style=flat-square&logo=leetcode&logoColor=f0f6fc" alt="LeetCode" />
-  </a>
-</p>
-
 <br />
 
 <p align="center">
