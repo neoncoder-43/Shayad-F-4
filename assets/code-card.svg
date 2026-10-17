@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="100%" height="100%">
+  <defs>
+    <style>
+      .mono-text {
+        font-family: 'SF Mono', 'Fira Code', Menlo, Monaco, Consolas, monospace;
+      }
+    </style>
+  </defs>
+
+  <!-- Card Body -->
+  <rect x="2" y="2" width="336" height="206" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+
+  <!-- Window Header -->
+  <rect x="2" y="2" width="336" height="30" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <circle cx="18" cy="17" r="4" fill="#484F58" />
+  <circle cx="30" cy="17" r="4" fill="#484F58" />
+  <circle cx="42" cy="17" r="4" fill="#484F58" />
+  <text x="170" y="21" fill="#8B949E" font-size="11" class="mono-text" text-anchor="middle">mindset.py</text>
+
+  <!-- Python Code Content (Clean Professional Syntax Highlighting) -->
+  <g transform="translate(24, 62)" class="mono-text" font-size="13" font-weight="500">
+    <!-- Line 1: while continuous_learning: -->
+    <text x="0" y="0">
+      <tspan fill="#FF7B72">while</tspan>
+      <tspan fill="#79C0FF" dx="6">continuous_learning</tspan>
+      <tspan fill="#C9D1D9">:</tspan>
+    </text>
+
+    <!-- Line 2: improve_skills() -->
+    <text x="20" y="25">
+      <tspan fill="#D2A8FF">improve_skills</tspan>
+      <tspan fill="#C9D1D9">()</tspan>
+    </text>
+
+    <!-- Line 3: architect_pipelines() -->
+    <text x="20" y="50">
+      <tspan fill="#D2A8FF">architect_pipelines</tspan>
+      <tspan fill="#C9D1D9">()</tspan>
+    </text>
+
+    <!-- Line 4: engineer_ai_solutions() -->
+    <text x="20" y="75">
+      <tspan fill="#D2A8FF">engineer_ai_solutions</tspan>
+      <tspan fill="#C9D1D9">()</tspan>
+    </text>
+
+    <!-- Line 5: deliver_value() -->
+    <text x="20" y="100">
+      <tspan fill="#D2A8FF">deliver_value</tspan>
+      <tspan fill="#C9D1D9">()</tspan>
+    </text>
+
+    <!-- Line 6: # Repeat with excellence -->
+    <text x="20" y="125" fill="#8B949E" font-style="italic">
+      # scalable &amp; production-ready
+    </text>
+  </g>
+</svg>

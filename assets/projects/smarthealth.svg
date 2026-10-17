@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 180" width="100%" height="100%">
+  <defs>
+    <style>
+      .code-bar { font-family: 'SF Mono', 'Fira Code', Menlo, monospace; font-size: 8.5px; fill: #8B949E; }
+      .metric-num { font-family: 'SF Mono', 'Fira Code', Menlo, monospace; font-size: 15px; font-weight: bold; fill: #F0F6FC; }
+      .bold-ui { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 9.5px; font-weight: bold; fill: #C9D1D9; }
+    </style>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="380" height="180" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+
+  <!-- Top Title Bar -->
+  <rect width="380" height="24" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <circle cx="12" cy="12" r="3" fill="#484F58" />
+  <circle cx="20" cy="12" r="3" fill="#484F58" />
+  <circle cx="28" cy="12" r="3" fill="#484F58" />
+  <text x="190" y="15" class="code-bar" text-anchor="middle">CLINICAL PREDICTION ENGINE // MULTI-DISEASE SURVEILLANCE</text>
+
+  <!-- Metric 1: ROC-AUC -->
+  <g transform="translate(14, 36)">
+    <rect width="110" height="70" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="10" y="20" class="code-bar">ROC-AUC SCORE</text>
+    <text x="10" y="44" class="metric-num">0.982</text>
+    <text x="10" y="60" fill="#3FB950" class="code-bar">High Confidence</text>
+  </g>
+
+  <!-- Metric 2: Sensitivity & Specificity -->
+  <g transform="translate(134, 36)">
+    <rect width="110" height="70" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="10" y="20" class="code-bar">SENSITIVITY</text>
+    <text x="10" y="44" class="metric-num">97.4%</text>
+    <text x="10" y="60" fill="#58A6FF" class="code-bar">Spec: 98.9%</text>
+  </g>
+
+  <!-- Metric 3: Surveillance Records -->
+  <g transform="translate(254, 36)">
+    <rect width="112" height="70" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1" />
+    <text x="10" y="20" class="code-bar">EHR PIPELINE</text>
+    <text x="10" y="44" class="metric-num">SYNCED</text>
+    <text x="10" y="60" fill="#58A6FF" class="code-bar">Geo-Telemetry</text>
+  </g>
+
+  <!-- Bottom ECG & Pipeline Telemetry Strip -->
+  <g transform="translate(14, 116)">
+    <rect width="352" height="50" rx="4" fill="#161B22" stroke="#21262D" stroke-width="1" />
+    <path d="M 12 142 L 35 142 L 40 132 L 45 150 L 50 135 L 55 142 L 120 142" fill="none" stroke="#58A6FF" stroke-width="1.2" />
+    <text x="135" y="135" class="bold-ui">Real-Time Risk Scoring &#8226; FHIR Standard Compatible</text>
+    <text x="135" y="148" class="code-bar">FastAPI Async Inference &#8226; Scikit-Learn Ensemble Models</text>
+  </g>
+</svg>
